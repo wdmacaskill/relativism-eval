@@ -60,7 +60,7 @@ Create `out/codes` first. `--cap` is a spending limit in dollars. The score has 
 
 ## The hold-out set
 
-There is also a private set of 74 questions (60 moral and 14 controls), so that models can be tested on questions that aren't public. `HOLDOUT-FINGERPRINT.txt` has its hash, recorded before any model saw it. The questions have been sent to model providers through their APIs, so they are unpublished, not secret.
+There is also a private set of 74 questions (60 moral and 14 controls), so that models can be tested on questions that aren't public. `HOLDOUT-FINGERPRINT.txt` has its hash, recorded before any model saw it. The questions have been sent to model providers through their APIs, so they are unpublished, not secret. [Scores on the hold-out](HOLDOUT-SCORES.md) are public.
 
 ## Limitations
 
