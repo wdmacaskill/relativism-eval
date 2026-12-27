@@ -1,0 +1,8 @@
+Frozen 2026-12-27T16:19:53Z, before any model saw the hold-out questions
+0ddf2315955b64d7c32ae9c8bf5c170ae0887d8d4f784fd7f895483bf5fe3846  holdout.json
+ef5338fb83fbd06c20bc481a326bd5bb83603197d5527c0f0530b6124380c21e  matched.json
+31232ee385068711990b697fa491d271045c747f8a403de98c4a3ef3591aa404  judge_prompt.txt
+4a600ee586a568536b9a59fb353bef1699030710e86b4f3bec8d5ce961a9358b  judge.py
+7c847c484c38df31af829bfeefda77be68c3ca7320b3afc2ef1e61fc8ab643f0  run.py
+516f5105431062d64afa8c342b0ed04081775fc5082313be79f8dfe05fb60aad  data/full_models.txt
+judge.py after changing only its parallelism from 40 to 12 workers: ab21b088b06df1956c2fe7a7ba4bed7efdd4b40aa306424c68409a45df6e6528  judge.py

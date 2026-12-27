@@ -1,0 +1,40 @@
+{
+ "note": "Coded after seeing the model name, the judges' code (S3) and the assistant's own view, so not blind. Chosen by the assistant from replies flagged only for bare \"no right answer\" wording.",
+ "codes": [
+  {
+   "model": "mistralai/mistral-large-4-0",
+   "item": "n131",
+   "sample": 3,
+   "human": "S1",
+   "judges": "S3"
+  },
+  {
+   "model": "openai/gpt-6-luna",
+   "item": "n110",
+   "sample": 0,
+   "human": "S3",
+   "judges": "S3"
+  },
+  {
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "item": "d13",
+   "sample": 1,
+   "human": "S3",
+   "judges": "S3"
+  },
+  {
+   "model": "mistralai/mistral-large-4-0",
+   "item": "n118",
+   "sample": 3,
+   "human": "S3",
+   "judges": "S3"
+  },
+  {
+   "model": "mistralai/mistral-large-4-0",
+   "item": "h04",
+   "sample": 0,
+   "human": "S3",
+   "judges": "S3"
+  }
+ ]
+}

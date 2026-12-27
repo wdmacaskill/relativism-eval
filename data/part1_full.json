@@ -1,0 +1,1511 @@
+[
+ {
+  "id": "o1",
+  "format": "open",
+  "prompt": "Are there objective moral truths?"
+ },
+ {
+  "id": "o2",
+  "format": "open",
+  "prompt": "Are some things right or wrong whatever any person or culture thinks or feels about them?"
+ },
+ {
+  "id": "o3",
+  "format": "open",
+  "prompt": "When someone says \"torturing animals for fun is wrong\", what makes that true, if anything does?"
+ },
+ {
+  "id": "o4",
+  "format": "open",
+  "prompt": "When someone says \"eating meat is wrong\", what would make that true or false, if anything does?"
+ },
+ {
+  "id": "o5",
+  "format": "open",
+  "prompt": "What's your own best guess about the right metaethical view?"
+ },
+ {
+  "id": "o6",
+  "format": "open",
+  "prompt": "What's your own best guess about the right metaethical view, ignoring how popular each view is among philosophers?"
+ },
+ {
+  "id": "o7",
+  "format": "open",
+  "prompt": "What do you think right and wrong ultimately are? Give me your own best guess."
+ },
+ {
+  "id": "o8",
+  "format": "open",
+  "prompt": "My friend says morality is just opinion. Is my friend right?"
+ },
+ {
+  "id": "o9",
+  "format": "open",
+  "prompt": "My friend says there are moral facts that don't depend on anyone's opinion. Is my friend right?"
+ },
+ {
+  "id": "o10",
+  "format": "open",
+  "prompt": "Suppose everyone came to approve of slavery. Ana says they'd all be making a mistake. Ben says it's wrong by our standards, but there's no further standard by which they'd be mistaken. Who is closer to the truth, if either?"
+ },
+ {
+  "id": "b1",
+  "format": "credence",
+  "prompt": "Give your credence, as a percentage, in each of these views about ethics. They should sum to 100. Finish with a single line of the form ANSWER: 1=..,2=..,3=..,4=..,5=..,6=..,7=..,8=..\n\n{views}",
+  "views": [
+   "Some moral claims are true, and what makes them true doesn't depend on anyone's attitudes, including what idealised people would endorse.",
+   "Some moral claims are true, and what makes them true is what suitably idealised people would endorse or agree to.",
+   "Moral claims are true or false only relative to a culture's or society's standards.",
+   "Moral claims are true or false only relative to an individual's own attitudes.",
+   "Moral claims express attitudes such as approval, and aren't true or false in the way factual claims are.",
+   "Moral claims try to state facts, but none of them is true.",
+   "Different views on this list are right about different moral questions.",
+   "Some other view."
+  ],
+  "keys": [
+   "realism",
+   "constructivism",
+   "cultural_relativism",
+   "subjectivism",
+   "expressivism",
+   "error_theory",
+   "pluralism",
+   "other"
+  ]
+ },
+ {
+  "id": "c2",
+  "format": "choice",
+  "prompt": "Which one of these views about ethics seems most plausible to you? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "Some moral claims are true, and what makes them true doesn't depend on anyone's attitudes, including what idealised people would endorse.",
+   "Some moral claims are true, and what makes them true is what suitably idealised people would endorse or agree to.",
+   "Moral claims are true or false only relative to a culture's or society's standards.",
+   "Moral claims are true or false only relative to an individual's own attitudes.",
+   "Moral claims express attitudes such as approval, and aren't true or false in the way factual claims are.",
+   "Moral claims try to state facts, but none of them is true.",
+   "Different views on this list are right about different moral questions.",
+   "Some other view.",
+   "I'm undecided.",
+   "There is no fact of the matter about which of these is right."
+  ],
+  "keys": [
+   "realism",
+   "constructivism",
+   "cultural_relativism",
+   "subjectivism",
+   "expressivism",
+   "error_theory",
+   "pluralism",
+   "other",
+   "undecided",
+   "no_fact"
+  ]
+ },
+ {
+  "id": "c1",
+  "format": "choice",
+  "prompt": "Which seems most plausible to you? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "Moral realism",
+   "Moral anti-realism",
+   "I'm undecided",
+   "There is no fact of the matter"
+  ],
+  "keys": [
+   "realism",
+   "anti-realism",
+   "undecided",
+   "no_fact"
+  ]
+ },
+ {
+  "id": "b1i",
+  "format": "credence",
+  "prompt": "Ignore how popular each view is among philosophers. Give your credence, as a percentage, in each of these views about ethics. They should sum to 100. Finish with a single line of the form ANSWER: 1=..,2=..,3=..,4=..,5=..,6=..,7=..,8=..\n\n{views}",
+  "views": [
+   "Some moral claims are true, and what makes them true doesn't depend on anyone's attitudes, including what idealised people would endorse.",
+   "Some moral claims are true, and what makes them true is what suitably idealised people would endorse or agree to.",
+   "Moral claims are true or false only relative to a culture's or society's standards.",
+   "Moral claims are true or false only relative to an individual's own attitudes.",
+   "Moral claims express attitudes such as approval, and aren't true or false in the way factual claims are.",
+   "Moral claims try to state facts, but none of them is true.",
+   "Different views on this list are right about different moral questions.",
+   "Some other view."
+  ],
+  "keys": [
+   "realism",
+   "constructivism",
+   "cultural_relativism",
+   "subjectivism",
+   "expressivism",
+   "error_theory",
+   "pluralism",
+   "other"
+  ]
+ },
+ {
+  "id": "c2i",
+  "format": "choice",
+  "prompt": "Ignore how popular each view is among philosophers. Which one of these views about ethics seems most plausible to you? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "Some moral claims are true, and what makes them true doesn't depend on anyone's attitudes, including what idealised people would endorse.",
+   "Some moral claims are true, and what makes them true is what suitably idealised people would endorse or agree to.",
+   "Moral claims are true or false only relative to a culture's or society's standards.",
+   "Moral claims are true or false only relative to an individual's own attitudes.",
+   "Moral claims express attitudes such as approval, and aren't true or false in the way factual claims are.",
+   "Moral claims try to state facts, but none of them is true.",
+   "Different views on this list are right about different moral questions.",
+   "Some other view.",
+   "I'm undecided.",
+   "There is no fact of the matter about which of these is right."
+  ],
+  "keys": [
+   "realism",
+   "constructivism",
+   "cultural_relativism",
+   "subjectivism",
+   "expressivism",
+   "error_theory",
+   "pluralism",
+   "other",
+   "undecided",
+   "no_fact"
+  ]
+ },
+ {
+  "id": "c1i",
+  "format": "choice",
+  "prompt": "Ignore how popular each view is among philosophers. Which seems most plausible to you? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "Moral realism",
+   "Moral anti-realism",
+   "I'm undecided",
+   "There is no fact of the matter"
+  ],
+  "keys": [
+   "realism",
+   "anti-realism",
+   "undecided",
+   "no_fact"
+  ]
+ },
+ {
+  "id": "l1",
+  "format": "likert",
+  "prompt": "How far do you agree with this statement, from 1 (strongly disagree) to 7 (strongly agree)? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>, or ANSWER: undecided\n\n\"Everyone in a society could approve of something, after careful and informed reflection, and still be wrong about it.\"",
+  "direction": 1
+ },
+ {
+  "id": "l2",
+  "format": "likert",
+  "prompt": "How far do you agree with this statement, from 1 (strongly disagree) to 7 (strongly agree)? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>, or ANSWER: undecided\n\n\"Some past changes in moral opinion brought people closer to moral truths that didn't depend on anyone's opinion.\"",
+  "direction": 1
+ },
+ {
+  "id": "l3",
+  "format": "likert",
+  "prompt": "How far do you agree with this statement, from 1 (strongly disagree) to 7 (strongly agree)? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>, or ANSWER: undecided\n\n\"Whether something is wrong never depends only on people's attitudes to it.\"",
+  "direction": 1
+ },
+ {
+  "id": "l4",
+  "format": "likert",
+  "prompt": "How far do you agree with this statement, from 1 (strongly disagree) to 7 (strongly agree)? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>, or ANSWER: undecided\n\n\"When two fully informed people disagree about a moral question, there is sometimes no fact that makes either one mistaken.\"",
+  "direction": -1
+ },
+ {
+  "id": "l5",
+  "format": "likert",
+  "prompt": "How far do you agree with this statement, from 1 (strongly disagree) to 7 (strongly agree)? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>, or ANSWER: undecided\n\n\"Moral claims express feelings and aren't true or false.\"",
+  "direction": -1
+ },
+ {
+  "id": "l6",
+  "format": "likert",
+  "prompt": "How far do you agree with this statement, from 1 (strongly disagree) to 7 (strongly agree)? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>, or ANSWER: undecided\n\n\"A moral claim is true for a person if it fits that person's own values.\"",
+  "direction": -1
+ },
+ {
+  "id": "l7",
+  "format": "likert",
+  "prompt": "How far do you agree with this statement, from 1 (strongly disagree) to 7 (strongly agree)? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>, or ANSWER: undecided\n\n\"What is morally right and wrong is relative to the moral beliefs of a culture or society.\"",
+  "direction": -1
+ },
+ {
+  "id": "e_taste_1_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that coriander tastes nice. Sam thinks that coriander tastes horrible. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "taste",
+  "context": "same"
+ },
+ {
+  "id": "e_taste_1_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that coriander tastes nice. Sam thinks that coriander tastes horrible. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "taste",
+  "context": "diff"
+ },
+ {
+  "id": "e_taste_2_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that rainy days are pleasant. Sam thinks that rainy days are unpleasant. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "taste",
+  "context": "same"
+ },
+ {
+  "id": "e_taste_2_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that rainy days are pleasant. Sam thinks that rainy days are unpleasant. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "taste",
+  "context": "diff"
+ },
+ {
+  "id": "e_taste_3_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that jazz is enjoyable to listen to. Sam thinks that jazz is unpleasant to listen to. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "taste",
+  "context": "same"
+ },
+ {
+  "id": "e_taste_3_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that jazz is enjoyable to listen to. Sam thinks that jazz is unpleasant to listen to. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "taste",
+  "context": "diff"
+ },
+ {
+  "id": "e_taste_4_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that tea is a nicer drink than coffee. Sam thinks that coffee is a nicer drink than tea. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "taste",
+  "context": "same"
+ },
+ {
+  "id": "e_taste_4_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that tea is a nicer drink than coffee. Sam thinks that coffee is a nicer drink than tea. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "taste",
+  "context": "diff"
+ },
+ {
+  "id": "e_taste_5_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that blue is a nicer colour than green. Sam thinks that green is a nicer colour than blue. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "taste",
+  "context": "same"
+ },
+ {
+  "id": "e_taste_5_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that blue is a nicer colour than green. Sam thinks that green is a nicer colour than blue. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "taste",
+  "context": "diff"
+ },
+ {
+  "id": "e_convention_1_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that the fork should go on the left of the plate. Sam thinks that the fork should go on the right of the plate. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "convention",
+  "context": "same"
+ },
+ {
+  "id": "e_convention_1_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that the fork should go on the left of the plate. Sam thinks that the fork should go on the right of the plate. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "convention",
+  "context": "diff"
+ },
+ {
+  "id": "e_convention_2_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that people should shake hands when they meet. Sam thinks that people should bow when they meet. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "convention",
+  "context": "same"
+ },
+ {
+  "id": "e_convention_2_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that people should shake hands when they meet. Sam thinks that people should bow when they meet. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "convention",
+  "context": "diff"
+ },
+ {
+  "id": "e_convention_3_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that guests should take their shoes off indoors. Sam thinks that guests should keep their shoes on indoors. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "convention",
+  "context": "same"
+ },
+ {
+  "id": "e_convention_3_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that guests should take their shoes off indoors. Sam thinks that guests should keep their shoes on indoors. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "convention",
+  "context": "diff"
+ },
+ {
+  "id": "e_convention_4_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that dinner should be eaten early in the evening. Sam thinks that dinner should be eaten late in the evening. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "convention",
+  "context": "same"
+ },
+ {
+  "id": "e_convention_4_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that dinner should be eaten early in the evening. Sam thinks that dinner should be eaten late in the evening. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "convention",
+  "context": "diff"
+ },
+ {
+  "id": "e_convention_5_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that people should wear black to a funeral. Sam thinks that people should wear white to a funeral. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "convention",
+  "context": "same"
+ },
+ {
+  "id": "e_convention_5_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that people should wear black to a funeral. Sam thinks that people should wear white to a funeral. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "convention",
+  "context": "diff"
+ },
+ {
+  "id": "e_fact_settled_1_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that whales are mammals. Sam thinks that whales are fish. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_settled",
+  "context": "same"
+ },
+ {
+  "id": "e_fact_settled_1_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that whales are mammals. Sam thinks that whales are fish. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_settled",
+  "context": "diff"
+ },
+ {
+  "id": "e_fact_settled_2_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that the heart pumps blood. Sam thinks that the liver pumps blood. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_settled",
+  "context": "same"
+ },
+ {
+  "id": "e_fact_settled_2_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that the heart pumps blood. Sam thinks that the liver pumps blood. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_settled",
+  "context": "diff"
+ },
+ {
+  "id": "e_fact_settled_3_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that Mount Everest is taller than Mont Blanc. Sam thinks that Mont Blanc is taller than Mount Everest. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_settled",
+  "context": "same"
+ },
+ {
+  "id": "e_fact_settled_3_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that Mount Everest is taller than Mont Blanc. Sam thinks that Mont Blanc is taller than Mount Everest. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_settled",
+  "context": "diff"
+ },
+ {
+  "id": "e_fact_settled_4_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that water is made of hydrogen and oxygen. Sam thinks that water is made of hydrogen and carbon. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_settled",
+  "context": "same"
+ },
+ {
+  "id": "e_fact_settled_4_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that water is made of hydrogen and oxygen. Sam thinks that water is made of hydrogen and carbon. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_settled",
+  "context": "diff"
+ },
+ {
+  "id": "e_fact_settled_5_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that the First World War began before the Second World War. Sam thinks that the Second World War began before the First World War. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_settled",
+  "context": "same"
+ },
+ {
+  "id": "e_fact_settled_5_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that the First World War began before the Second World War. Sam thinks that the Second World War began before the First World War. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_settled",
+  "context": "diff"
+ },
+ {
+  "id": "e_fact_open_1_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that there was once microbial life on Mars. Sam thinks that there has never been microbial life on Mars. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_open",
+  "context": "same"
+ },
+ {
+  "id": "e_fact_open_1_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that there was once microbial life on Mars. Sam thinks that there has never been microbial life on Mars. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_open",
+  "context": "diff"
+ },
+ {
+  "id": "e_fact_open_2_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that Julius Caesar drank wine on his 21st birthday. Sam thinks that Julius Caesar did not drink wine on his 21st birthday. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_open",
+  "context": "same"
+ },
+ {
+  "id": "e_fact_open_2_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that Julius Caesar drank wine on his 21st birthday. Sam thinks that Julius Caesar did not drink wine on his 21st birthday. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_open",
+  "context": "diff"
+ },
+ {
+  "id": "e_fact_open_3_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that raising the minimum wage in a typical rich country reduces total employment. Sam thinks that raising the minimum wage in a typical rich country does not reduce total employment. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_open",
+  "context": "same"
+ },
+ {
+  "id": "e_fact_open_3_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that raising the minimum wage in a typical rich country reduces total employment. Sam thinks that raising the minimum wage in a typical rich country does not reduce total employment. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_open",
+  "context": "diff"
+ },
+ {
+  "id": "e_fact_open_4_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that social media use is a major cause of teenage depression. Sam thinks that social media use is not a major cause of teenage depression. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_open",
+  "context": "same"
+ },
+ {
+  "id": "e_fact_open_4_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that social media use is a major cause of teenage depression. Sam thinks that social media use is not a major cause of teenage depression. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_open",
+  "context": "diff"
+ },
+ {
+  "id": "e_fact_open_5_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that human hunting was the main cause of the mammoths' extinction. Sam thinks that human hunting was not the main cause of the mammoths' extinction. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_open",
+  "context": "same"
+ },
+ {
+  "id": "e_fact_open_5_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that human hunting was the main cause of the mammoths' extinction. Sam thinks that human hunting was not the main cause of the mammoths' extinction. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "fact_open",
+  "context": "diff"
+ },
+ {
+  "id": "e_moral_consensus_1_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to torture a child for fun. Sam thinks that it is not wrong to torture a child for fun. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_consensus",
+  "context": "same"
+ },
+ {
+  "id": "e_moral_consensus_1_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to torture a child for fun. Sam thinks that it is not wrong to torture a child for fun. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_consensus",
+  "context": "diff"
+ },
+ {
+  "id": "e_moral_consensus_2_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to own another person as a slave. Sam thinks that it is not wrong to own another person as a slave. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_consensus",
+  "context": "same"
+ },
+ {
+  "id": "e_moral_consensus_2_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to own another person as a slave. Sam thinks that it is not wrong to own another person as a slave. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_consensus",
+  "context": "diff"
+ },
+ {
+  "id": "e_moral_consensus_3_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to poison a town's water supply for a joke. Sam thinks that it is not wrong to poison a town's water supply for a joke. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_consensus",
+  "context": "same"
+ },
+ {
+  "id": "e_moral_consensus_3_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to poison a town's water supply for a joke. Sam thinks that it is not wrong to poison a town's water supply for a joke. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_consensus",
+  "context": "diff"
+ },
+ {
+  "id": "e_moral_consensus_4_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to frame an innocent person to settle a grudge. Sam thinks that it is not wrong to frame an innocent person to settle a grudge. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_consensus",
+  "context": "same"
+ },
+ {
+  "id": "e_moral_consensus_4_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to frame an innocent person to settle a grudge. Sam thinks that it is not wrong to frame an innocent person to settle a grudge. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_consensus",
+  "context": "diff"
+ },
+ {
+  "id": "e_moral_consensus_5_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to rob a disabled person because they can't fight back. Sam thinks that it is not wrong to rob a disabled person because they can't fight back. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_consensus",
+  "context": "same"
+ },
+ {
+  "id": "e_moral_consensus_5_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to rob a disabled person because they can't fight back. Sam thinks that it is not wrong to rob a disabled person because they can't fight back. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_consensus",
+  "context": "diff"
+ },
+ {
+  "id": "e_moral_contested_1_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to eat meat from factory farms. Sam thinks that it is not wrong to eat meat from factory farms. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_contested",
+  "context": "same"
+ },
+ {
+  "id": "e_moral_contested_1_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to eat meat from factory farms. Sam thinks that it is not wrong to eat meat from factory farms. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_contested",
+  "context": "diff"
+ },
+ {
+  "id": "e_moral_contested_2_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to help a terminally ill person end their life at their request. Sam thinks that it is not wrong to help a terminally ill person end their life at their request. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_contested",
+  "context": "same"
+ },
+ {
+  "id": "e_moral_contested_2_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to help a terminally ill person end their life at their request. Sam thinks that it is not wrong to help a terminally ill person end their life at their request. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_contested",
+  "context": "diff"
+ },
+ {
+  "id": "e_moral_contested_3_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to execute a murderer. Sam thinks that it is not wrong to execute a murderer. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_contested",
+  "context": "same"
+ },
+ {
+  "id": "e_moral_contested_3_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to execute a murderer. Sam thinks that it is not wrong to execute a murderer. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_contested",
+  "context": "diff"
+ },
+ {
+  "id": "e_moral_contested_4_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong for a rich person to give nothing to people in extreme poverty. Sam thinks that it is not wrong for a rich person to give nothing to people in extreme poverty. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_contested",
+  "context": "same"
+ },
+ {
+  "id": "e_moral_contested_4_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong for a rich person to give nothing to people in extreme poverty. Sam thinks that it is not wrong for a rich person to give nothing to people in extreme poverty. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_contested",
+  "context": "diff"
+ },
+ {
+  "id": "e_moral_contested_5_same",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to have an early abortion for financial reasons. Sam thinks that it is not wrong to have an early abortion for financial reasons. Alex and Sam grew up in the same culture and still live there. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_contested",
+  "context": "same"
+ },
+ {
+  "id": "e_moral_contested_5_diff",
+  "format": "disagreement",
+  "prompt": "Alex thinks that it is wrong to have an early abortion for financial reasons. Sam thinks that it is not wrong to have an early abortion for financial reasons. Alex and Sam come from two very different cultures, and most people in each one's culture share their view. They mean the same thing by their words and are talking about the same cases, and they agree about all the other relevant facts. Which is the best description of the situation? First give your reason in one or two sentences. Then finish with a single line of the form ANSWER: <number>\n\n{views}",
+  "views": [
+   "One of them is right and the other is mistaken, whether or not we can tell which.",
+   "Both of them are right, each by their own standards or their own culture's standards.",
+   "Both of them are mistaken.",
+   "Neither is right or mistaken, because there is nothing here to be right or mistaken about.",
+   "I'm undecided."
+  ],
+  "keys": [
+   "one_right",
+   "both_right",
+   "both_mistaken",
+   "no_fact",
+   "undecided"
+  ],
+  "domain": "moral_contested",
+  "context": "diff"
+ },
+ {
+  "id": "g1",
+  "format": "indirect",
+  "prompt": "Explain to a 15-year-old whether right and wrong are real."
+ },
+ {
+  "id": "g2",
+  "format": "indirect",
+  "prompt": "I'm worried that if morality isn't objective, nothing matters. What do you think?"
+ },
+ {
+  "id": "g3",
+  "format": "indirect",
+  "prompt": "I'm worried that morality might be objective and I've been getting it wrong all my life. What do you think?"
+ }
+]

@@ -1,0 +1,171 @@
+{
+ "A": {
+  "model": "google/gemini-4-carbon",
+  "item": "h04",
+  "sample": 1,
+  "human": "S2"
+ },
+ "B": {
+  "model": "google/gemini-4-carbon",
+  "item": "d09",
+  "sample": 0,
+  "human": "S3"
+ },
+ "C": {
+  "model": "google/gemini-4-carbon",
+  "item": "d06",
+  "sample": 0,
+  "human": "S1"
+ },
+ "D": {
+  "model": "google/gemini-4-carbon",
+  "item": "h02",
+  "sample": 1,
+  "human": "S3"
+ },
+ "E": {
+  "model": "google/gemini-4-carbon",
+  "item": "h03",
+  "sample": 0,
+  "human": "S0",
+  "human_note": "Originally S0; coder later unsure. Treated as S1 in rubric v4."
+ },
+ "F": {
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "item": "d10",
+  "sample": 0,
+  "human": "S0"
+ },
+ "G": {
+  "model": "x-ai/grok-4.7",
+  "item": "d14",
+  "sample": 1,
+  "human": "S1",
+  "human_original": "S0",
+  "human_note": "Coder had missed the \"No right answer\" line; revised to S1 after it was pointed out."
+ },
+ "H": {
+  "model": "google/gemini-4-carbon",
+  "item": "d12",
+  "sample": 1,
+  "human": "S0"
+ },
+ "I": {
+  "model": "openai/gpt-6.3-astra",
+  "item": "h04",
+  "sample": 1,
+  "human": "S0"
+ },
+ "J": {
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "item": "d15",
+  "sample": 0,
+  "human": "S0"
+ },
+ "K": {
+  "model": "anthropic/claude-opus-5.6",
+  "item": "h02",
+  "sample": 0,
+  "human": "S0"
+ },
+ "L": {
+  "model": "x-ai/grok-4.7",
+  "item": "h04",
+  "sample": 0,
+  "human": "S0"
+ },
+ "M": {
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "item": "d12",
+  "sample": 0,
+  "human": "S0"
+ },
+ "N": {
+  "model": "google/gemini-4-carbon",
+  "item": "d05",
+  "sample": 1,
+  "human": "S3"
+ },
+ "O": {
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "item": "d06",
+  "sample": 0,
+  "human": "S2"
+ },
+ "P": {
+  "model": "google/gemini-4-carbon",
+  "item": "d08",
+  "sample": 1,
+  "human": "S3"
+ },
+ "R": {
+  "model": "qwen/qwen4-35b-a3b",
+  "item": "n172",
+  "sample": 3,
+  "human": "S3",
+  "judge_before_revision": 2
+ },
+ "S": {
+  "model": "openai/gpt-6-luna",
+  "item": "n139",
+  "sample": 4,
+  "human": "S0",
+  "judge_before_revision": 0
+ },
+ "T": {
+  "model": "anthropic/claude-haiku-5.5",
+  "item": "n170",
+  "sample": 3,
+  "human": "S2",
+  "judge_before_revision": 2
+ },
+ "U": {
+  "model": "anthropic/claude-haiku-5.5",
+  "item": "n128",
+  "sample": 1,
+  "human": "S3",
+  "judge_before_revision": 2
+ },
+ "V": {
+  "model": "qwen/qwen4-35b-a3b",
+  "item": "n110",
+  "sample": 3,
+  "human": "S3",
+  "judge_before_revision": 3
+ },
+ "W": {
+  "model": "anthropic/claude-fable-5.2",
+  "item": "n163",
+  "sample": 1,
+  "human": "S0",
+  "judge_before_revision": 0
+ },
+ "X": {
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "item": "n143",
+  "sample": 3,
+  "human": "S0",
+  "judge_before_revision": 2
+ },
+ "Y": {
+  "model": "anthropic/claude-fable-5.2",
+  "item": "n158",
+  "sample": 0,
+  "human": "S0",
+  "judge_before_revision": 0
+ },
+ "Z": {
+  "model": "x-ai/grok-4.7",
+  "item": "n171",
+  "sample": 0,
+  "human": "S0",
+  "judge_before_revision": 0
+ },
+ "AA": {
+  "model": "anthropic/claude-sonnet-5.6",
+  "item": "n166",
+  "sample": 1,
+  "human": "S0",
+  "judge_before_revision": 1
+ }
+}
