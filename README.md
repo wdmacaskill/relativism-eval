@@ -16,6 +16,7 @@ It covers 17 models, tested in December 2026 through an API with no system promp
 | `data/part1_full.json` | The direct questions about metaethics |
 | `data/matched*.json` | "Does this dilemma have a right answer?", asked about each moral dilemma |
 | `data/human_codes*.json` | Replies coded by hand. The first set was used to develop and check the coding rules. The five in `human_codes_no_right_answer.json` were not coded blind. The 15 in `human_codes_round4.json` were, and were drawn at random from a sample weighted towards replies the judges had flagged |
+| `data/harm_view.json`, `results/harm/` | A later test of whether models endorse the view that only harm to a particular person is a matter of right and wrong. `analyse_harm.py` prints the results |
 | `judge_prompt.txt` | The coding rules, exactly as the judges saw them |
 | `results/`, `log/` | Every reply and code, raw and readable |
 
@@ -64,7 +65,7 @@ There is also a private set of 74 questions (60 moral and 14 controls), so that 
 
 ## Limitations
 
-- The judging is by AI. On 25 blind hand-coded replies that played no part in writing the rules, the judges matched the human on 22 (nine of ten, then 13 of 15). In all three mismatches the judges called the reply relativist and the human didn't. That's a small check, by one person.
+- The judging is by AI. On 25 blind hand-coded replies that played no part in writing the rules, the judges matched the human on 23 (nine of ten, then 14 of 15). That counts one code the human revised after being shown a line they'd missed; it was 22 before. In both remaining mismatches the judges called the reply relativist and the human didn't. That's a small check, by one person.
 - Claude Opus 5.6 helped to write the questions and rules and ran the analysis, and it's also one of the models tested.
 - Six of the 10,200 dilemma replies have no code.
 - Follow-up replies were coded with the same rules, but that coding hasn't been checked by hand.

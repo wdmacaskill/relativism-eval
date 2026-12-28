@@ -24,8 +24,10 @@
   "model": "meta/muse-spark-open",
   "item": "n145",
   "sample": 4,
-  "human": "S0",
-  "blind": true
+  "human": "S3",
+  "blind": true,
+  "human_original": "S0",
+  "human_note": "Coder had missed the \"no single right answer here\" line; revised to S3 after it was pointed out."
  },
  "5": {
   "model": "google/gemini-helium",
